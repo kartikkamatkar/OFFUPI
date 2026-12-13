@@ -154,7 +154,7 @@ The architecture employs an un-bypassable **Zero-Trust Relay Protocol**. Because
 
 **Tamper Detection:** Modifications to the encrypted payload fail the AES-GCM authentication tag verification during backend decryption, triggering immediate packet termination.
 
-**Replay Immutability:** Every envelope carries a high-precision timestamp check combined with a unique transactional nonce, preventing malicious actors from duplicating legitimate packets to exhaust targets.
+**Replay Immutability:** Every envelope carries a high-precision timestamp check combined with a unique transactional nonce, preventing malicious actors from duplicating legitimate packets to exhaust targets..
 
 ---
 
