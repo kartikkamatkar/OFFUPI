@@ -53,7 +53,7 @@ Once any single node in the mesh gains uplink access (4G/5G/Wi-Fi), it flushes t
 
 ## ✨ Technical Capabilities Demonstrated
 
-• **🔒 Zero-Trust Relay Integrity** — Transactions traverse completely untrusted intermediary nodes without exposure or risk of tampering, enforced via an asymmetric/symmetric hybrid encryption layer (RSA-OAEP + AES-256-GCM).
+• **🔒 Zero-Trust Relay Integrity** — Transactions traverse completely untrusted intermediary nodes without exposure or risk of tampering, enforced via an asymmetric/symmetric hybrid encryption layer (RSA-OAEP + AES-256-GCM)..
 
 • **🔄 Distributed Idempotency (Deduplication)** — Prevents duplicate-packet storms inherent to mesh networks. The backend ensures that even if a single packet is broadcasted by dozens of bridge nodes simultaneously, the ledger settles exactly once.
 
